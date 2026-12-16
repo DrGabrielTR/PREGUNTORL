@@ -38,4 +38,12 @@ En iPhone abre la aplicación en Safari y elige Compartir → Añadir a pantalla
 
 El código de la aplicación se distribuye bajo [Apache 2.0](LICENSE). Esta licencia de software no se extiende al banco de preguntas, las imágenes ni el logotipo.
 
+**Materiales docentes y documentación**
+
+© 2026 Gabriel Trinidad Ruiz. Los materiales docentes y la documentación originales de PREGUNTORL se distribuyen bajo la licencia [Creative Commons Reconocimiento 4.0 Internacional (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Puedes compartirlos y adaptarlos, incluso con fines comerciales. Debes reconocer la autoría de Gabriel Trinidad Ruiz, citar la fuente, enlazar la licencia e indicar si has realizado cambios.
+
+Quedan fuera de CC BY 4.0 el código, el logotipo y los materiales de terceros, incluidos los enunciados, las alternativas y las imágenes de exámenes ajenos. Cada uno conserva sus propias condiciones de uso.
+
 [Otra aplicación del autor · Base de datos para Otoneurología](https://github.com/DrGabrielTR/BaseDatosMedica)
