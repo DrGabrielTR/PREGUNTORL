@@ -1,0 +1,83 @@
+body{overflow-wrap:anywhere}
+header>div,nav,.row{flex-wrap:wrap;height:auto;min-height:64px;gap:6px}
+nav{min-height:44px}
+main:focus{outline:none}
+main:focus-visible{outline-offset:-3px}
+button,input,summary{min-height:44px;max-width:100%;white-space:normal}
+:focus-visible{outline:3px solid #925300;outline-offset:3px}
+.actions>*{white-space:normal;flex:auto}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr))}
+.card,.opt>*{min-width:0}
+.opt{align-items:flex-start}
+.opt span{flex:none}
+.opt div,.question,.context,.explain{white-space:pre-wrap}
+.question{font-size:1.25rem;line-height:1.5}
+.opt{font-size:1.125rem}
+.large .question,.large .opt,.large .opt small,.large .context,.large .panel p{font-size:1.45rem}
+.context{margin-block:1em}
+.panel p+p{margin-top:12px}
+.photo{width:100%}
+.photo img{display:block;max-width:100%;max-height:42vh;margin:0 auto}
+dialog{border:none;border-radius:16px;max-width:96vw;color:inherit}
+dialog::backdrop{background:#10264acc}
+dialog div{overflow:auto;max-height:70vh}
+dialog img{width:100%}
+dialog img.zoom{width:220%}
+summary{cursor:pointer;font-weight:650}
+progress{width:100%;accent-color:#145caa}
+footer{padding:10px;font-size:14px}
+@media(max-width:480px){.opt{padding:12px;gap:8px}.panel{padding:14px}nav button{font-size:14px}.hero>div{width:100%}}
+nav button:first-child{display:inline-block}
+@media(max-width:680px){.card{grid-template-columns:54px minmax(0,1fr) 20px}.card small{grid-column:2}}
+
+.opt.good,.opt.bad,div.opt{padding:13px 17px;border-radius:14px;border:1px solid var(--b)}
+div.opt.good{border-color:#098061}
+div.opt.bad{border-color:#bc594b}
+progress{display:block;height:8px;margin:12px 0 22px}
+header>div{min-height:78px}
+@media(max-width:680px){header>div{min-height:62px}div.opt{padding:12px}}
+[hidden]{display:none!important}
+body{margin:0;padding-bottom:env(safe-area-inset-bottom)}
+main{padding-bottom:32px}
+.chips,.numbers{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips button,.numbers button{padding:9px 13px;font-size:1rem}
+.numbers button{min-width:44px}
+.numbers .current{outline:2px solid #986000}
+input[type=number]{display:block;width:100%;margin-top:5px;border:1px solid #869dbc;background:white;padding:9px;border-radius:12px}
+input[type=checkbox]{vertical-align:middle;width:24px}
+select,input{font:inherit;color:inherit;min-width:0}
+label{font-weight:600}
+.panel h2:first-child{margin-top:0}
+.panel .muted, .muted{margin:6px 0;line-height:1.55}
+hr{border:0;border-top:1px solid var(--b)}
+.listrow{border-top:1px solid var(--b);padding:14px 0}
+.large .muted,.large button,.large label,.large small,.large summary{font-size:1.16rem}
+.warning{color:#8f3426;font-weight:650}
+button{touch-action:manipulation}
+button:disabled{opacity:1;color:#58657a;background:#edf1f6}
+.actions>*{flex:1 1 140px}
+.row>*{min-width:0}
+.entry>*{min-width:0}
+.entry .icon{flex:none}
+.hero img{object-fit:contain}
+.opt div{white-space:pre-wrap;overflow-wrap:anywhere}
+dialog{max-width:min(96vw,1200px)}
+dialog div{overscroll-behavior:contain}
+summary{padding:9px 0}
+input[type=file]{width:100%;font-size:1rem}
+.loading{font-size:1.25rem}
+.timer{font-variant-numeric:tabular-nums}
+@media(max-width:680px){.hero .art{max-width:100%}.card .row{width:auto}.panel{padding:14px}.hero h1{font-size:1.7rem}nav{gap:2px}.logo{font-size:1.05rem}nav button{padding-inline:6px}.chips button{font-size:.95rem}}
+.hero button+button{margin-top:10px}
+.hero button{margin-right:8px}
+.panel label{margin:12px 0}
+.chips .on:before{content:'✓ ';font-size:.875em}
+.chips button:first-child.on:before{content:''}
+.opt.on span:after{content:'✓';font-size:.8rem}
+.opt.on span{display:flex;align-items:center;justify-content:center;gap:2px}
+.opt small{color:#344d69}
+summary:focus-visible{outline-offset:1px}
+.chips button:focus-visible,button:focus-visible{outline-offset:2px}
+.narrow>label{margin-top:20px}
+input[type=file]{padding-block:8px}
+@media(max-width:680px){.hero button{margin-right:0}.hero .cap{letter-spacing:1px}.entry{padding-inline:13px}.entry .icon{width:37px}.hero h1{line-height:1.2}}

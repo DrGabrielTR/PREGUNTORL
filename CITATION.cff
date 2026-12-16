@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Para citar PREGUNTORL, utilice los datos de esta ficha."
+type: software
+title: "PREGUNTORL. Aplicación interactiva para el aprendizaje y la autoevaluación en Otorrinolaringología"
+version: "1.0"
+authors:
+  - family-names: "Trinidad Ruiz"
+    given-names: "Gabriel"
+    affiliation: "Unidad de Otoneurología (CHUB). Universidad de Extremadura."
+    orcid: "https://orcid.org/0000-0002-6917-4928"
+abstract: "Aplicación web docente en español para practicar con preguntas explicadas de Otorrinolaringología, configurar exámenes y revisar el progreso local."
+keywords:
+  - Otorrinolaringología
+  - Educación médica
+  - Autoevaluación
+repository-code: "https://github.com/DrGabrielTR/PREGUNTORL"
+url: "https://drgabrieltr.github.io/PREGUNTORL/"
