@@ -1,5 +1,7 @@
 # PREGUNTORL 1.0
 
+[![DOI 10.5281/zenodo.25280979](https://zenodo.org/badge/DOI/10.5281/zenodo.25280979.svg)](https://doi.org/10.5281/zenodo.25280979)
+
 [**Abrir PREGUNTORL**](https://drgabrieltr.github.io/PREGUNTORL/)
 
 Aplicación interactiva para el aprendizaje y la autoevaluación en Otorrinolaringología.
