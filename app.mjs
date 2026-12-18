@@ -70,6 +70,41 @@ function home(){
   if(state.active)intro.append(button('Continuar sesión →',()=>question()))
   intro.append(button('Crear examen a medida →',()=>config('exam')))
   const hero=box('hero',logo,intro)
+  if(!matchMedia('(display-mode: standalone)').matches && !navigator.standalone){
+    const install=button('Instalar aplicación',toggleGuide)
+    install.setAttribute('aria-expanded','false')
+    intro.append(install)
+    let installGuide
+    function toggleGuide(){
+      if(installGuide){
+        installGuide.remove()
+        installGuide=null
+        install.setAttribute('aria-expanded','false')
+        install.focus()
+        return
+      }
+      const android=/Android/i.test(navigator.userAgent)
+      const ios=/iPhone|iPad|iPod/i.test(navigator.userAgent)
+      const apple=details('iPhone y iPad · Safari',
+        el('p','1. Abre esta página en Safari. Pulsa Compartir (cuadrado con flecha hacia arriba) directamente o desde el menú de la página.'),
+        el('p','2. Elige «Añadir a pantalla de inicio». Si no aparece, busca «Editar acciones» al final de la lista.'),
+        el('p','3. Activa «Abrir como app web» si aparece y pulsa «Añadir».'))
+      const chrome=details('Android · Chrome',
+        el('p','1. Abre esta página en Chrome y pulsa el menú de tres puntos (⋮).'),
+        el('p','2. Elige «Añadir a pantalla de inicio» y después «Instalar», o pulsa «Instalar aplicación» si aparece directamente.'),
+        el('p','3. Confirma la instalación.'))
+      apple.open=ios
+      chrome.open=android
+      installGuide=box('panel',h('Cómo instalar PREGUNTORL'),
+        ...(android?[chrome,apple]:[apple,chrome]),
+        note('Abre PREGUNTORL desde el nuevo icono con Internet y espera a ver «Disponible sin conexión» antes de desconectarte.'),
+        button('Cerrar instrucciones',toggleGuide))
+      installGuide.tabIndex=-1
+      hero.after(installGuide)
+      install.setAttribute('aria-expanded','true')
+      installGuide.focus()
+    }
+  }
   function card(title,sub,action,path){
     const node=button('',action,'card')
     const icon=el('span','','icon')
